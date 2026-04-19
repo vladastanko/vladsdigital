@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://vlads-digital.com/sitemap.xml

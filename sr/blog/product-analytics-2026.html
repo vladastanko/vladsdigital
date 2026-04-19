@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SEWLD3GBZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5SEWLD3GBZ');
+  </script>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-M3CPDN65');</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Istražite kako vam Mixpanel i Firebase mogu pomoći da donosite bolje odluke o proizvodu putem detaljne analitike ponašanja korisnika i praćenja događaja u realnom vremenu." />
+  <title>Analitika proizvoda uz Mixpanel i Firebase | Vlad's Digital</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="/images/logo.png" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-left">
+        <img src="/images/logo.png" alt="Logo" class="logo-img" />
+        <div class="logo-text">Vlad's Digital</div>
+      </div>
+      <nav class="navigation">
+        <ul>
+            <li><a href="/sr/index.html">Početna</a></li>
+            <li><a href="/sr/services.html">Usluge</a></li>
+            <li><a href="/sr/blog.html" class="active">Blog</a></li>
+            <li><a href="/sr/contact.html">Kontakt</a></li>
+                        <!-- Nakon Contact linka, pre Schedule dugmeta -->
+            <li class="language-selector">
+              <a href="#" id="lang-toggle" class="nav-link-icon">
+                <i class="fas fa-globe"></i>
+              </a>
+              <ul id="lang-dropdown" class="lang-dropdown-menu">
+                <li><a href="/blog/product-analytics-2026.html">Engleski</a></li>
+                <li><a href="/ru/blog/product-analytics-2026.html">Ruski</a></li>
+                <li><a href="/sr/blog/product-analytics-2026.html">Srpski</a></li>
+              </ul>
+            </li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <a href="https://calendly.com/vladsdigital444/30min" target="_blank" class="schedule-btn">Zakaži konsultaciju 🚀</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="blog-post">
+    <div class="container">
+      <h1 class="blog-title">Analitika proizvoda uz Mixpanel i Firebase</h1>
+      <img src="/images/blog-product-analytics.png" alt="Product Analytics Dashboard" class="blog-image" />
+      <div class="blog-content">
+        <h2>Uvod</h2>
+        U današnjem svetu vođenom proizvodima, uspešni digitalni biznisi više ne nagađaju šta njihovi korisnici žele — oni prate svaku značajnu interakciju i pretvaraju podatke u akciju. Uz alate kao što su <strong>Mixpanel</strong> i <strong>Firebase</strong>, preduzeća mogu dobiti uvide u realnom vremenu o ponašanju korisnika, usvajanju funkcionalnosti, obrascima zadržavanja i zdravlju angažmana. U ovom vodiču istražujemo kako izgraditi robustan sistem i strategiju za analitiku proizvoda koji pokreću rast u 2026. godini.</p>
+
+        <h2>Šta je analitika proizvoda i zašto je važna</h2>
+        <p>Analitika proizvoda je proces prikupljanja, tumačenja i delovanja na osnovu podataka o tome kako korisnici interaguju sa vašim proizvodom. Fokusira se na **„šta“, „kako“ i „zašto“** korisničkih akcija unutar aplikacije ili platforme — daleko nadmašujući osnovne marketinške metrike.</p>
+
+        <p>Pravilno primenjena, analitika proizvoda pomaže da:</p>
+        <ul>
+          <li>Razumete korisničke putanje i korišćenje funkcionalnosti</li>
+          <li>Identifikujete zastoj ili faze napuštanja</li>
+          <li>Pratite usklađenost proizvoda sa tržištem kroz zadržavanje i angažman</li>
+          <li>Prioritizujete razvojni plan na osnovu stvarnog ponašanja</li>
+          <li>Pokrećete personalizaciju, komunikacijske i "life" kampanje</li>
+        </ul>
+
+        <h2>Ključni alati: Mixpanel i Firebase</h2>
+        <p>U Vlad's Digital-u gradimo analitičke sisteme za proizvode koristeći kombinaciju Mixpanel i Firebase — koji pokrivaju različite aspekte praćenja, infrastrukture i vizualizacije:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Alat</th>
+              <th>Svrha</th>
+              <th>Primer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Firebase (GA4)</strong></td>
+              <td>Analitika backend-a, izveštavanje o padovima, događaji u realnom vremenu</td>
+              <td>Prijave, informacije o uređaju, pregled ekrana</td>
+            </tr>
+            <tr>
+              <td><strong>Mixpanel</strong></td>
+              <td>Analitika ponašanja, segmentacija, zadržavanje, tokovi</td>
+              <td>Korišćenje funkcionalnosti, onboarding, analiza kohorti</td>
+            </tr>
+            <tr>
+              <td><strong>BigQuery</strong></td>
+              <td>Napredni upiti, spajanje podataka iz Firebase i CRM-a</td>
+              <td>Napredni korisnici po segmentima, LTV po izvoru</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Šta klijent zapravo dobija</h2>
+        <p>Kada primenjujemo analitiku proizvoda, klijenti dobijaju kompletan, operativan sistem analitike prilagođen poslovnim ciljevima. Standardna isporuka uključuje:</p>
+        <ul>
+          <li><strong>Plan praćenja događaja:</strong>Detaljan plan ključnih korisničkih interakcija usklađen sa poslovnim ciljevima.</li>
+          <li><strong>Custom Mixpanel dashboard:</strong>Tokovi, kohorte, grafikoni zadržavanja i analize angažmana</li>
+          <li><strong>Integracija Firebase-a:</strong> Logovanje u realnom vremenu, monitoring padova i metrički podaci o uređajima i sesijama</li>
+          <li><strong>Shema i taksonomija podataka:</strong>Čista struktura događaja i svojstava za dugoročnu konzistentnost</li>
+          <li><strong>BigQuery data pipeline:</strong>Za napredne upite i istorijske izveštaje</li>
+          <li><strong>Automatizovani izveštaji:</strong>Mesečni izvršni rezimei isporučeni putem PDF-a ili Slack/email-a</li>
+        </ul>
+
+        <h2>Strategije za razumevanje proizvoda</h2>
+        <p>Da bismo prevazišli površinsko izveštavanje, primenjujemo višeslojnu strategiju:</p>
+        <ul>
+          <li><strong>Funnel analize:</strong>Identifikacija mesta gubitka korisnika u ključnim procesima (onboarding, checkout, nadogradnja)</li>
+          <li><strong>Cohort zadržavanje :</strong>Merenje vernosti korisnika u zavisnosti od nedelje registracije, izvora ili ponašanja</li>
+          <li><strong>Segmentacija korisnika:</strong>Analiza po tipu korisnika, zemlji, planu ili verziji aplikacije</li>
+          <li><strong>Mapiranje životnog ciklusa:</strong>Praćenje prelaza korisnika od aktivacije do navike ili odustajanja</li>
+          <li><strong>A/B testiranje:</strong>Integracija sa remote config (Firebase) ili Mixpanel eksperimentima</li>
+        </ul>
+
+        <h2>Vizualizacija uvida — Dashboards & Izveštaji</h2>
+        <p>Ne prikupljamo samo podatke — transformišemo ih u interaktivne kontrolne table koje pomažu timovima za proizvod i rast da donose brze odluke.</p>
+
+        <ul>
+          <li><strong>Dashboards:</strong>Interaktivni Mixpanel paneli organizovani prema funkcijama, publici i tokovima</li>
+          <li><strong>Heatmaps (FullStory ili Hotjar):</strong>Za analizu kliktanja i identifikaciju problema u upotrebljivosti</li>
+          <li><strong>Nedeljni i mesečni izveštaji:</strong>Vizualizovani KPI-jevi sa jasnim zaključcima</li>
+          <li><strong>Upozoravanje:</strong>Podešavanje pragova za skokove u odustajanju, padove ili porast grešaka</li>
+        </ul>
+
+        <p>Primer strukture dashboard-a:</p>
+        <ul>
+          <li>📊 <strong>Pregled angažmana:</strong> DAU, MAU, sesije</li>
+          <li>🧭 <strong>Korisnički tokovi</strong>Ulazne tačke, putanje pretrage, interakcije sa funkcijama</li>
+          <li>⏳ <strong>Zadržavanje:</strong>Kohorte aktivnih korisnika za 1, 7 i 30 dana</li>
+          <li>💸 <strong>Konverzije:</strong> Od probnog perioda do plaćenih korisnika ili od pregleda do kupovine/li>
+          <li>🚨 <strong>Drop-off:</strong> Identifikacija stranica ili događaja sa najvećim napuštanjem</li>
+        </ul>
+
+        <h2>Studija: Optimizacija zadržavanja mobilne aplikacije</h2>
+        <p>SaaS klijent sa aplikacijom za produktivnost imao je problem sa zadržavanjem korisnika nakon 3 dana. Implementirali smo Firebase SDK za praćenje u realnom vremenu i koristili Mixpanel za kreiranje tokova baziranih na događajima. Identifikovali smo propušten korak aktivacije (preskakanje tutorijala), redizajnirali onboarding i testirali varijante A/B eksperimentima. Rezultat: Zadržavanje nakon 3 dana poraslo je sa 28% na 41% za samo 3 nedelje.</p>
+
+        <h2>Često postavljana pitanja</h2>
+        <p><strong>Q:</strong>Mogu li istovremeno integrisati Firebase i Mixpanel?</p>
+        <p><strong>A:</strong>Da, koristimo Firebase za sirovo backend logovanje, a Mixpanel za analitiku ponašanja — zajedno pružaju kompletan pregled proizvoda.</p>
+
+        <p><strong>Q:</strong> Koje platforme podržavate?</p>
+        <p><strong>A:</strong> Web (JavaScript), iOS, Android, React Native, i Flutter aplikacije — sa prilagođenim planovima tagovanja za svaku platformu.</p>
+
+        <p><strong>Q:</strong>Šta ako već koristim Google Analytics?</p>
+        <p><strong>A:</strong>GA4 je odličan za akviziciju i marketing; preporučujemo dodavanje alata za analitiku proizvoda kao što je Mixpanel za detaljnu analizu ponašanja unutar aplikacije.</p>
+
+        <h2>Zaključak — Spremni da bolje upoznate svoje korisnike?</h2>
+        <p>Analitika proizvoda nije luksuz — to je osnova savremenog rasta digitalnih proizvoda. Implementacijom robusne strategije koristeći Mixpanel i Firebase, možete otkriti uvide koji vode ka boljem korisničkom iskustvu, većem zadržavanju i pametnijem razvoju proizvoda.</p>
+
+        <p><strong>Želite da otključate puni potencijal vaše aplikacije ili platforme? <a href="/sr/contact.html">zakažite besplatnu sesiju upoznavanja analitike</a> danas.</strong></p>
+      </div>
+
+    </div>
+  </section>
+
+  <a href="https://wa.me/381631880715" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp whatsapp-icon"></i>
+  </a>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Stankovic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>

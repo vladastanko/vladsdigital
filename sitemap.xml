@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- DEFAULT / ENGLISH -->
+  <url>
+    <loc>https://vlads-digital.com/</loc>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://vlads-digital.com/services.html</loc>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://vlads-digital.com/contact.html</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url><loc>https://vlads-digital.com/e-commerce.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/web-analytics.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/cro.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/seo.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ads.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/reports.html</loc><priority>0.8</priority></url>
+
+  <url>
+    <loc>https://vlads-digital.com/blog.html</loc>
+    <priority>0.7</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- BLOG POSTS (EN) -->
+  <url>
+    <loc>https://vlads-digital.com/blog/cro-strategies-2025.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://vlads-digital.com/blog/effective-website-dashboard.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://vlads-digital.com/blog/product-analytics-2025.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
+
+  <!-- ========================================================= -->
+  <!-- SERBIAN VERSION / SR -->
+  <!-- ========================================================= -->
+
+  <url>
+    <loc>https://vlads-digital.com/sr/index.html</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <url><loc>https://vlads-digital.com/sr/services.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/contact.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/e-commerce.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/web-analytics.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/cro.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/seo.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/ads.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/sr/reports.html</loc><priority>0.8</priority></url>
+
+  <url>
+    <loc>https://vlads-digital.com/sr/blog.html</loc>
+    <priority>0.7</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- BLOG POSTS (SR) -->
+  <url><loc>https://vlads-digital.com/sr/blog/cro-strategies-2025.html</loc><priority>0.6</priority></url>
+  <url><loc>https://vlads-digital.com/sr/blog/effective-website-dashboard.html</loc><priority>0.6</priority></url>
+  <url><loc>https://vlads-digital.com/sr/blog/product-analytics-2025.html</loc><priority>0.6</priority></url>
+
+
+  <!-- ========================================================= -->
+  <!-- RUSSIAN VERSION / RU -->
+  <!-- ========================================================= -->
+
+  <url>
+    <loc>https://vlads-digital.com/ru/index.html</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <url><loc>https://vlads-digital.com/ru/services.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/contact.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/e-commerce.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/web-analytics.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/cro.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/seo.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/ads.html</loc><priority>0.8</priority></url>
+  <url><loc>https://vlads-digital.com/ru/reports.html</loc><priority>0.8</priority></url>
+
+  <url>
+    <loc>https://vlads-digital.com/ru/blog.html</loc>
+    <priority>0.7</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+
+  <!-- BLOG POSTS (RU) -->
+  <url><loc>https://vlads-digital.com/ru/blog/cro-strategies-2025.html</loc><priority>0.6</priority></url>
+  <url><loc>https://vlads-digital.com/ru/blog/effective-website-dashboard.html</loc><priority>0.6</priority></url>
+  <url><loc>https://vlads-digital.com/ru/blog/product-analytics-2025.html</loc><priority>0.6</priority></url>
+
+</urlset>

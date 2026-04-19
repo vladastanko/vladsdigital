@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5SEWLD3GBZ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5SEWLD3GBZ');
+    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M3CPDN65');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Izrada efektivnih dashboard-a za sajt koristeći Looker Studio | Vlad's Digital</title>
+    <meta name="description" content="Naučite kako da kreirate modernu i efikasnu kontrolnu tablu za sajt koristeći Looker Studio. Pratite korake kroz najbolje prakse za praćenje i vizualizaciju ključnih metrika" />
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3CPDN65"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header>
+      <div class="header-inner">
+        <div class="header-left">
+          <img src="/images/logo.png" alt="Logo" class="logo-img" />
+          <div class="logo-text">Vlad's Digital</div>
+        </div>
+        <nav class="navigation">
+          <ul>
+            <li><a href="/sr/index.html">Početna</a></li>
+            <li><a href="/sr/services.html">Usluge</a></li>
+            <li><a href="/sr/blog.html" class="active">Blog</a></li>
+            <li><a href="/sr/contact.html">Kontakt</a></li>
+                                    <!-- Nakon Contact linka, pre Schedule dugmeta -->
+            <li class="language-selector">
+              <a href="#" id="lang-toggle" class="nav-link-icon">
+                <i class="fas fa-globe"></i>
+              </a>
+              <ul id="lang-dropdown" class="lang-dropdown-menu">
+                <li><a href="/blog/effective-website-dashboard.html">Engleski</a></li>
+                <li><a href="/ru/blog/effective-website-dashboard.html">Ruski</a></li>
+                <li><a href="/sr/blog/effective-website-dashboard.html">Srpski</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-right">
+          <a href="https://calendly.com/vladsdigital444/30min" target="_blank" class="schedule-btn">Zakaži konsultaciju 🚀</a>
+        </div>
+      </div>
+    </header>
+
+        <section class="blog-post">
+      <div class="container">
+        <h1 class="blog-title">Izrada efektivnih dashboard-a u Looker Studio</h1>
+        <img src="/images/blog-dashboard.png" alt="Dashboard preview" class="blog-image" />
+        <div class="blog-content">
+          <!-- Full revised content here, formatted in semantic HTML (h2, p, ul, etc.) -->
+          <h2>Uvod</h2>
+          <p>U današnjem digitalnom okruženju zasnovanom na podacima, dashboard za sajtove postao je ključni alat za pretvaranje kompleksnih podataka u jasne i primenljive uvide. Kombinovanjem snažnih funkcija praćenja Google Analytics-a sa dinamičkom vizualizacijom Looker Studio-a (ranije Google Data Studio), možete dizajnirati kontrolne table koje ne samo da informišu, već i inspirišu strateške akcije.</p>
+          
+          <h2>Zašto je dizajn dashboard-a važan</h2>
+          <p>Dashboard je više od zbirke grafikona — to je medijum za pričanje priče. Pažljivo dizajnirana tabla pomaže timovima da razumeju ponašanje korisnika, identifikuju trendove i usklade odluke sa merljivim podacima. Sa druge strane, zatrpane ili previše tehničke table otežavaju upotrebljivost i prihvatanje</p>
+          <ul>
+            <li><strong>Jasnoća:</strong> Koristite jasne oznake i vizuale da bi podaci bili lako razumljivi na prvi pogled.</li>
+            <li><strong>Relevantnost:</strong> Fokusirajte se samo na metrike koje podržavaju ključne ciljeve.</li>
+            <li><strong>Interaktivnost:</strong> Omogućite filtere i izbor vremenskog perioda za dinamičku analizu.</li>
+            <li><strong>Vizuelna privlačnost:</strong> Primenujte čiste rasporede, konzistentne boje i intuitivne grafikone.</li>
+          </ul>
+
+          <h2>Korak 1: Podesite Google Analytics</h2>
+          <p>Počnite konfigurisanje sa GA4 koji omogućava praćenje događaja i nudi prediktivne metrike prilagođene modernim tablama. Koristite Google Tag Manager za pojednostavljeno upravljanje oznakama i definisanje ključnih događaja kao što su podnošenje formi, pregled proizvoda ili preuzimanja. Redovni auditi osiguravaju da su vaši podaci tačni i pouzdani.</p>
+
+          <h2>Korak 2: Povezivanje sa Looker Studio</h2>
+          <p>Looker Studio vam omogućava interaktivnu vizualizaciju podataka iz Google Analytics-a. Nakon kreiranja novog izveštaja i povezivanja vašeg GA svojstva, izaberite relevantne metrike:</p>
+          <ul>
+            <li><strong>Saobraćaj:</strong> Sesije, Korisnici, Pregledi stranica</li>
+            <li><strong>Angažman:</strong> Stopa napuštanja, Trajanje sesije</li>
+            <li><strong>Conversions:</strong> Ostvareni ciljevi, Prihodi</li>
+            <li><strong>Uvidi o publici:</strong> Tip uređaja, geografija</li>
+          </ul>
+
+          <h2>Korak 3: Dizajniranje dashboard-a</h2>
+          <p>oristite strukturirani raspored sa posebnim sekcijama za Pregled, Saobraćaj, Ponašanje i Ciljeve. Uključite vremenske grafikone za prikaz trendova, stubične grafikone za poređenja i kartice za ključne pokazatelje performansi. Prilagodite brendiranje izveštaja, dodajte pomoćne informacije i ubacite filtere datuma radi bolje upotrebljivosti.</p>
+
+          <h2>Najbolje prakse</h2>
+          <ul>
+            <li><strong>Poznajte svoju publiku:</strong> Prilagodite prikaze za marketinške stručnjake, rukovodioce ili product timove.</li>
+            <li><strong>Ostanite fokusirani:</strong> Izbegavajte pretrpavanje kontrolne table prevelikim brojem grafikona.</li>
+            <li><strong>Redovno ažuriranje:</strong> Osvežavajte vizuale i izvore podataka kvartalno kako biste ostali usklađeni sa poslovnim potrebama.</li>
+            <li><strong>Osigurajte pristupačnost:</strong> Dizajnirajte responzivne rasporede za korisnike mobilnih uređaja.</li>
+          </ul>
+
+          <h2>Zaključak</h2>
+          <p>Dobro strukturiran dashboard zasnovan na Google Analytics-u i Looker Studio-u pretvara razbacane podatke u strateške uvide. Primjenom najboljih praksi u dizajnu, interaktivnosti i pripovedanju podataka, vaša tabla postaje ključni alat za unapređenje poslovnog rasta.</p>
+          <p><strong>Počnite da gradite svoju kontrolnu tablu danas — i pretvorite podatke u konkurentsku prednost.</strong></p>
+
+          <h2>Često postavljana pitanja</h2>
+          <p><strong>Q:</strong> Mogu li koristiti Looker Studio sa drugim izvorima podataka?</p>
+          <p><strong>A:</strong> Da, Looker Studio podržava sve Google servise i preko 800 partnerskih konektora.</p>
+          <p><strong>Q:</strong> Kako da dashboard bude prilagođen mobilnim uređajima?</p>
+          <p><strong>A:</strong> Koristite manji broj vidžeta po redu, veći tekst i responzivne kartice za ključne pokazatelje</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="https://wa.me/381631880715" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp whatsapp-icon"></i>
+    </a>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Stankovic. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/js/script.js"></script>
+  </body>
+</html>
